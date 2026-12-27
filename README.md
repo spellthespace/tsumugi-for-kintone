@@ -63,6 +63,14 @@ npm run upload          # 署名（private.ppk）してパッケージし、検�
 
 不具合の報告や改善の提案は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
+## 開発元
+
+Tsumugi for kintone は、[Spell The Space合同会社](https://spellthe.space)が開発しています。専任のIT担当がいない中小企業と一緒に業務の仕組みを作りながら、社内のIT人材を育てる会社です。
+
+- [Tsumugi の紹介ページ](https://spellthe.space/tsumugi)
+- [うちの開発](https://spellthe.space/uchino-kaihatsu)：開発を通じて社内のIT人材を育てる、6ヶ月の伴走サービス
+- [会社概要](https://spellthe.space/company)
+
 ## ライセンス
 
 [MIT](LICENSE)（Ｓｐｅｌｌ Ｔｈｅ Ｓｐａｃｅ合同会社）。配置計算に同梱している [elkjs](https://github.com/kieler/elkjs) は EPL-2.0 です（[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)）。
